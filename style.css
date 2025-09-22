@@ -1,0 +1,47 @@
+form {
+    position: relative;
+    height: 600px;
+}
+
+input[type="text"], input[type="email"], input[type="tel"] {
+    width: 50%;
+    height: 30px;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+textarea {
+    width: 50%;
+    height: 100px;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#submit-btn {
+    top: 400px;
+    left: 50vw;
+}
+
+#alternative-btn {
+    top: 450px;
+    left: 40vw;
+}
+
+#another-btn {
+    top: 450px;
+    left: 60vw;
+}
+
+#option1-btn {
+    top: 500px;
+    left: 40vw;
+}
+
+#option2-btn {
+    top: 500px;
+    left: 60vw;
+}
